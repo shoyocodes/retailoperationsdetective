@@ -24,5 +24,5 @@ def verify_token(
         print("JWT ERROR:", str(e))
         raise HTTPException(
             status_code=401,
-            detail="Invalid or expired token"
+            detail="Invalid or expired token,please login again to get a new token"
         )
